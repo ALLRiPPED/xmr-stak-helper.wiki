@@ -30,4 +30,4 @@ This is the help you understand which Currency to select in the Helper and also 
      cryptonight_haven
      cryptonight_heavy
 
-this should help you get past any problems you may have coming to any decisions about what/which coin/algo you should use in `Currency`in the helper.
+this should help you get past any problems you may have coming to any decisions about what/which coin/algo you should use in `Currency`in the Helper.
